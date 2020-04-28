@@ -1,3 +1,1 @@
-<p align="center">
-**[[Hugin]]**
-</p>
+<p align="center">**[[Hugin]]**</p>
