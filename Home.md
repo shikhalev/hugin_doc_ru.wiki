@@ -1,7 +1,7 @@
-# Перевод документации по [Hugin](http://hugin.sourceforge.net/)
+# Перевод документации по [Hugin<sup>🗗</sup>](http://hugin.sourceforge.net/)
 
-* Оригинал — [https://wiki.panotools.org/Hugin](https://wiki.panotools.org/Hugin) и далее по ссылкам.
+* Оригинал — [https://wiki.panotools.org/Hugin<sup>🗗</sup>](https://wiki.panotools.org/Hugin) и далее по ссылкам.
 
-* Начальная страница перевода здесь — [Hugin](Hugin).
+* Начальная страница перевода здесь — [[Hugin]].
 
 Лицензия данного перевода — [GNU FDL 1.3](LICENSE).
