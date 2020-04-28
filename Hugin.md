@@ -1,4 +1,4 @@
-<small>[Исходный текст<sup>🗗</sup>](https://wiki.panotools.org/Hugin)</small>
+<small>[источник<sup>🗗</sup>](https://wiki.panotools.org/Hugin)</small>
 
 **Hugin** — это открытая программа для сшивки панорам и графический интерфейс (GUI) для [[Panorama tools]]. Так же он предоставляет ряд дополнительных компонентов и инструментов командной строки.
 
