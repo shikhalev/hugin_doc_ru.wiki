@@ -1,1 +1,1 @@
-<p align="center"><b>[[Hugin]]</b> | License [[GNU FDL 1.3|LICENSE]]</p>
+<p align="center">[источник<sup>🗗</sup>](https://wiki.panotools.org/Hugin) | <b>[[Hugin]]</b> | Лицензия (перевода) [[GNU FDL 1.3|LICENSE]]</p>
