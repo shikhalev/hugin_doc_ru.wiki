@@ -5,5 +5,3 @@
 <img src="img/hugin-logo.png" />
 </p>
 
-## Перевод документации по [Hugin<sup>🗗</sup>](http://hugin.sourceforge.net/)
-
