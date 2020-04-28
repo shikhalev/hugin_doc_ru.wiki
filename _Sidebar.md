@@ -1,5 +1,6 @@
 * [оригинал<sup>🗗</sup>](https://wiki.panotools.org/Hugin)
 * [[README|Home]]
+* [[LICENSE]]
 
 <hr />
 
