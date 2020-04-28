@@ -25,7 +25,7 @@ Hugin также поддерживает использование масок,
 * [Официальный сайт Hugin<sup>🗗</sup>](http://hugin.sourceforge.net/) на SourceForge. Скриншоты, учебники, документация, ссылки и т.д.
 * [Страница проекта<sup>🗗</sup>](http://sourceforge.net/projects/hugin) на SourceForge. Файлы для скачивания.
 * [Hugin на Launchpad<sup>🗗</sup>](https://launchpad.net/hugin). База известных багов и фичреквесты.
-* [[Hugin FAQ|Hugin_FAQ]]. Часто задаваемые вопросы.
+* [[Hugin FAQ]]. Часто задаваемые вопросы.
 
 ## Интерфейс пользователя
 
