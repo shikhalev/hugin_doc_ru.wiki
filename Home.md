@@ -5,3 +5,5 @@
 * Начальная страница перевода здесь — **[[Hugin]]**.
 
 Лицензия данного перевода — [GNU FDL 1.3](LICENSE).
+
+![Hugin Logo](img/hugin-logo.png)
