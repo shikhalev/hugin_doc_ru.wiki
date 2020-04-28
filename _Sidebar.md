@@ -1,4 +1,4 @@
-* [источник<sup>🗗</sup>](https://wiki.panotools.org/Hugin)
+* [оригинал<sup>🗗</sup>](https://wiki.panotools.org/Hugin)
 * [[README|Home]]
 
 <hr />
