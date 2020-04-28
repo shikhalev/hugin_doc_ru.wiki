@@ -1,1 +1,1 @@
-<p align="center"><b>[[Hugin]]<b></p>
+<p align="center"><b>[[Hugin]]</b> | License [[GNU FDL 1.3|LICENSE]]</p>
