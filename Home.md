@@ -6,4 +6,8 @@
 
 Лицензия данного перевода — [GNU FDL 1.3](LICENSE).
 
+<p align="center">
+
 ![Hugin Logo](img/hugin-logo.png)
+
+</p>
