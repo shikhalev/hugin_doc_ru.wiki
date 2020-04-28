@@ -2,6 +2,6 @@
 
 * Оригинал — [https://wiki.panotools.org/Hugin<sup>🗗</sup>](https://wiki.panotools.org/Hugin) и далее по ссылкам.
 
-* Начальная страница перевода здесь — [[Hugin]].
+* Начальная страница перевода здесь — **[[Hugin]]**.
 
 Лицензия данного перевода — [GNU FDL 1.3](LICENSE).
